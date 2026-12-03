@@ -1,2 +1,2 @@
-# E-CommerceShopCart
+# e-shopcart
 This is E-Commerce Shopping Cart
